@@ -1,0 +1,11 @@
+node_modules/
+frontend/node_modules/
+__pycache__/
+.venv/
+*.pyc
+.env
+.DS_Store
+dist/
+frontend/dist/
+work/
+outputs/
